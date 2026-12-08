@@ -11,37 +11,37 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || "https://ryhar.my.id"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || "https://guslaaa.github.io/Portofolio/"),
   title: {
     default: "Gusla | Portfolio",
     template: "%s | Gusla Portfolio",
   },
-  description: "Personal portfolio of RyHar. Software Developer specializing in Next.js, Node.js, and modern web development.",
-  keywords: ["RyHar", "Portfolio", "Software Developer", "Web Development", "Backend", "Frontend", "Next.js", "React", "Node.js"],
-  authors: [{ name: "RyHar" }],
-  creator: "RyHar",
+  description: "Personal portfolio of guslaaa. Software Developer specializing in Next.js, Node.js, and modern web development.",
+  keywords: ["guslaaa", "Portfolio", "Software Developer", "Web Development", "Backend", "Frontend", "Next.js", "React", "Node.js"],
+  authors: [{ name: "guslaaa" }],
+  creator: "guslaaa",
   openGraph: {
     type: "website",
     locale: "id_ID",
     url: "/",
-    title: "RyHar | Portfolio",
-    description: "Personal portfolio of RyHar. Software Developer specializing in Next.js, Node.js, and modern web development.",
-    siteName: "RyHar Portfolio",
+    title: "guslaaa | Portfolio",
+    description: "Personal portfolio of guslaaa. Software Developer specializing in Next.js, Node.js, and modern web development.",
+    siteName: "guslaaa Portfolio",
     images: [
       {
         url: "/images/hero.jpg",
         width: 1200,
         height: 630,
-        alt: "RyHar Portfolio",
+        alt: "guslaaa Portfolio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "RyHar | Portfolio",
-    description: "Personal portfolio of RyHar. Software Developer specializing in Next.js, Node.js, and modern web development.",
+    title: "guslaaa | Portfolio",
+    description: "Personal portfolio of guslaaa. Software Developer specializing in Next.js, Node.js, and modern web development.",
     images: ["/images/hero.jpg"],
-    creator: "@RyHar",
+    creator: "@guslaaa",
   },
   icons: {
     icon: "/images/hero.jpg",
