@@ -288,7 +288,8 @@ const projectList = [
       "Data Cleaning",
     ],
     liveDemoUrl: "https://canva.link/7tslgosphvpbd4n",
-    githubUrl: "https://github.com/guslaaa"
-  },
+    githubUrl: "https://github.com/guslaaa",
+    isPrivateRepo: false
+  }, 
 
 ]

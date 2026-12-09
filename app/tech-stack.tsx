@@ -91,7 +91,7 @@ const techCategories = [
       //{ name: "Docker", svg: "./icons/docker.svg" },
       //{ name: "Linux", svg: "./icons/linux.svg" },
       //{ name: "Nginx", svg: "./icons/nginx.svg" },
-      { name: "Postman", svg: "./icons/postman.svg" },
+      //{ name: "Postman", svg: "./icons/postman.svg" },
     ],
   },
 ]

@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     siteName: "guslaaa Portfolio",
     images: [
       {
-        url: "/images/hero.jpg",
+        url: "/images/main.jpg",
         width: 1200,
         height: 630,
         alt: "guslaaa Portfolio",
@@ -40,13 +40,13 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "guslaaa | Portfolio",
     description: "Personal portfolio of guslaaa. Software Developer specializing in Next.js, Node.js, and modern web development.",
-    images: ["/images/hero.jpg"],
+    images: ["/images/main.jpg"],
     creator: "@guslaaa",
   },
   icons: {
-    icon: "/images/hero.jpg",
-    shortcut: "/images/hero.jpg",
-    apple: "/images/hero.jpg",
+    icon: "/images/main.jpg",
+    shortcut: "/images/main.jpg",
+    apple: "/images/main.jpg",
   },
   alternates: {
     canonical: "/",
